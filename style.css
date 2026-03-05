@@ -1,0 +1,109 @@
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #ff6a00, #ee0979, #00c9ff);
+
+    background-size: 300% 300%;
+
+    animation: bgMove 8s infinite alternate;
+
+}
+
+@keyframes bgMove {
+
+    0% { background-position: left; }
+
+    100% { background-position: right; }
+
+}
+
+.container {
+
+    width: 350px;
+
+    margin: 40px auto;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+h2 {
+
+    text-align: center;
+
+    color: #ee0979;
+
+}
+
+label {
+
+    font-weight: bold;
+
+    margin-top: 10px;
+
+    display: block;
+
+}
+
+input, select {
+
+    width: 100%;
+
+    padding: 8px;
+
+    margin-top: 5px;
+
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ccc;
+
+}
+
+button {
+
+    width: 100%;
+
+    padding: 10px;
+
+    background: linear-gradient(to right, #00c9ff, #92fe9d);
+
+    border: none;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+}
+
+#successMsg {
+
+    text-align: center;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+    color: green;
+
+}
